@@ -17,9 +17,7 @@
   <img src="https://img.shields.io/badge/c%E1%BA%ADp%20nh%E1%BA%ADt-t%E1%BB%B1%20%C4%91%E1%BB%99ng-5A6E4B" alt="Tự cập nhật">
 </p>
 
-<!-- ẢNH BÌA — thêm khi có ảnh minh hoạ:
-<p align="center"><img src="assets/screens/hero.png" alt="Storii Desktop" width="100%"></p>
--->
+<p align="center"><img src="assets/screens/01-hero.png" alt="Storii Desktop — giao diện sáng và tối" width="100%"></p>
 
 ## Điện thoại thì nhỏ, concert thì dài.
 
@@ -36,13 +34,14 @@ Một đêm nhạc trọn vẹn, một album nghe từ đầu tới cuối, mộ
 - **Thoải mái tuỳ chỉnh** — giao diện Sáng / Tối, tiếng Việt / English, phím tắt tự gán, chọn mục mở khi khởi động, chọn nguồn lời bài hát.
 - **Tự cập nhật** — bản mới được tải ngầm và cài khi bạn khởi động lại, không phải tải bộ cài lần nữa.
 
-<!-- ẢNH TÍNH NĂNG — thêm khi có ảnh minh hoạ:
-| Trang chương trình | Now Playing |
+## Ảnh màn hình
+
+| | |
 |---|---|
-| <a href="assets/screens/concert.png"><img src="assets/screens/concert.png" alt="Trang chương trình"></a> | <a href="assets/screens/nowplaying.png"><img src="assets/screens/nowplaying.png" alt="Now Playing"></a> |
-| **Trình phát video** | **Storii-Note** |
-| <a href="assets/screens/player.png"><img src="assets/screens/player.png" alt="Trình phát video"></a> | <a href="assets/screens/note.png"><img src="assets/screens/note.png" alt="Storii-Note"></a> |
--->
+| <a href="assets/screens/02-nowplaying.png"><img src="assets/screens/02-nowplaying.png" alt="Now Playing"></a> | <a href="assets/screens/03-concert.png"><img src="assets/screens/03-concert.png" alt="Trang chương trình"></a> |
+| <a href="assets/screens/04-radial.png"><img src="assets/screens/04-radial.png" alt="Menu xoay"></a> | <a href="assets/screens/05-player.png"><img src="assets/screens/05-player.png" alt="Trình phát video"></a> |
+| <a href="assets/screens/06-note.png"><img src="assets/screens/06-note.png" alt="Storii-Note"></a> | <a href="assets/screens/07-search.png"><img src="assets/screens/07-search.png" alt="Tìm kiếm"></a> |
+| <a href="assets/screens/08-settings.png"><img src="assets/screens/08-settings.png" alt="Cài đặt"></a> | <a href="assets/screens/09-login.png"><img src="assets/screens/09-login.png" alt="Đăng nhập"></a> |
 
 ## Tài khoản & dữ liệu của bạn
 
