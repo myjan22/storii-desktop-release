@@ -1,0 +1,20 @@
+{
+  "_huong_dan": "Danh sach dem nguoc trong Cai dat cua Storii Desktop. Sua file nay tren GitHub (Commit changes) la app tu cap nhat trong vai phut, khong can ra ban moi. date: 'YYYY-MM-DD' hoac 'YYYY-MM-DDTHH:mm' (gio Viet Nam). keep_days: so ngay van hien sau khi su kien da dien ra. hidden: true de tam an. id: dat 1 lan, khong doi (dung de giu tien do thanh %).",
+  "events": [
+    {
+      "id": "hat25",
+      "title": "HAT25",
+      "subtitle": "Hà Anh Tuấn",
+      "date": "2031-12-17",
+      "keep_days": 3
+    },
+    {
+      "id": "nuocnon",
+      "title": "Nước Non",
+      "subtitle": "Hà Anh Tuấn Live Concert · Hà Nội",
+      "subtitle_en": "Ha Anh Tuan Live Concert · Hanoi",
+      "date": "2027-03-20",
+      "keep_days": 3
+    }
+  ]
+}
