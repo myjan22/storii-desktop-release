@@ -23,7 +23,7 @@
       "subtitle_en": "Lunar New Year 2027",
       "date": "2027-02-04",
       "keep_days": 3,
-      "hidden": true
+      "hidden": false
     }
   ]
 }
