@@ -15,6 +15,15 @@
       "subtitle_en": "Ha Anh Tuan Live Concert · Hanoi",
       "date": "2027-03-20",
       "keep_days": 3
+    },
+    {
+      "id": "tetnguyendan",
+      "title": "Tết Nguyên Đán",
+      "subtitle": "Tết Nguyên Đán 2027",
+      "subtitle_en": "Lunar New Year 2027",
+      "date": "2027-02-04",
+      "keep_days": 3,
+      "hidden": true
     }
   ]
 }
