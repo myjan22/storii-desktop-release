@@ -25,13 +25,15 @@ Một đêm nhạc trọn vẹn, một album nghe từ đầu tới cuối, mộ
 
 ## Có gì trong Storii Desktop
 
-- **Storii-Tube** — mỗi chương trình có trang riêng với ảnh lớn; màu giao diện tự đổi theo ảnh bìa. Nhớ chỗ xem dở để **xem tiếp** đúng đoạn đang dừng.
-- **Trình phát video** — chọn chất lượng, tốc độ 0.5×–2×, phụ đề, bản âm thanh, khung hình; toàn màn hình hoặc **video mini** nổi ở góc khi bạn tiếp tục duyệt. Video lỗi sẽ tự chuyển sang video kế tiếp.
-- **Storii-Sound & Now Playing** — đĩa than xoay theo nhạc, nền mờ theo ảnh bìa, **lời bài hát chạy theo thời gian** (bấm vào một dòng để tua tới), hàng chờ đánh số và phát ngẫu nhiên hiện đúng thứ tự.
-- **Storii-Note** — trang đọc căn đều, có **tự cuộn** với tốc độ tuỳ chỉnh.
-- **MY-STORII** — video & nhạc yêu thích, playlist của bạn, nội dung **Đặc quyền**, danh sách xem tiếp.
+- **Storii-Tube** — mỗi chương trình có trang riêng với ảnh bìa hiện trọn và **phần giới thiệu kiểu Netflix**: năm, thời lượng, lời giới thiệu, nghệ sĩ, khách mời, ê-kíp. Màu giao diện tự đổi theo ảnh bìa; nhớ chỗ xem dở để **xem tiếp** đúng đoạn đang dừng.
+- **Trình phát video** — chọn chất lượng, tốc độ 0.5×–2×, phụ đề, bản âm thanh, khung hình; toàn màn hình hoặc thu nhỏ thành **video mini** nổi ở góc khi bạn tiếp tục duyệt. Video lỗi sẽ tự chuyển sang video kế tiếp.
+- **Storii-Sound & Now Playing** — đĩa than xoay theo nhạc, nền mờ theo ảnh bìa, **lời bài hát chạy theo thời gian** (bấm vào một dòng để tua tới), hàng chờ đánh số và phát ngẫu nhiên hiện đúng thứ tự. Bật / tắt lời và đổi nguồn lời **ngay trên thanh phát**.
+- **Storii-Note** — khi đọc, thanh phát hoá **thanh đọc**: đã đọc bao nhiêu %, còn mấy phút, **cỡ chữ** 80–160% và **tự cuộn**. Ảnh trong bài giữ đúng tỉ lệ, không bị cắt hay vỡ nét.
+- **Lịch & đếm ngược** — trong Cài đặt: mùa, thứ, ngày dương và **ngày âm lịch**, cùng đếm ngược các đêm diễn sắp tới. Danh sách sự kiện **tự cập nhật**, không cần chờ bản mới.
+- **MY-STORII** — video & nhạc yêu thích, **Playlist của tôi** gộp cả playlist và album đã bấm tim trên một trang, nội dung **Đặc quyền**, danh sách xem tiếp.
 - **Tìm kiếm chung** — gõ một lần ra cả video, bài hát và bài viết (Ctrl + K), không cần gõ dấu.
 - **Thoải mái tuỳ chỉnh** — giao diện Sáng / Tối, tiếng Việt / English, phím tắt tự gán, chọn mục mở khi khởi động, chọn nguồn lời bài hát.
+- **Làm quen nhanh** — lần đầu đăng nhập có hướng dẫn từng bước qua thanh bên, menu xoay ở cả 3 mục và mục mở sẵn khi vào app.
 - **Tự cập nhật** — bản mới được tải ngầm và cài khi bạn khởi động lại, không phải tải bộ cài lần nữa.
 
 ## Ảnh màn hình
@@ -40,8 +42,10 @@ Một đêm nhạc trọn vẹn, một album nghe từ đầu tới cuối, mộ
 |---|---|
 | <a href="assets/screens/02-nowplaying.png"><img src="assets/screens/02-nowplaying.png" alt="Now Playing"></a> | <a href="assets/screens/03-concert.png"><img src="assets/screens/03-concert.png" alt="Trang chương trình"></a> |
 | <a href="assets/screens/04-radial.png"><img src="assets/screens/04-radial.png" alt="Menu xoay"></a> | <a href="assets/screens/05-player.png"><img src="assets/screens/05-player.png" alt="Trình phát video"></a> |
-| <a href="assets/screens/06-note.png"><img src="assets/screens/06-note.png" alt="Storii-Note"></a> | <a href="assets/screens/07-search.png"><img src="assets/screens/07-search.png" alt="Tìm kiếm"></a> |
-| <a href="assets/screens/08-settings.png"><img src="assets/screens/08-settings.png" alt="Cài đặt"></a> | <a href="assets/screens/09-login.png"><img src="assets/screens/09-login.png" alt="Đăng nhập"></a> |
+| <a href="assets/screens/06-note.png"><img src="assets/screens/06-note.png" alt="Thanh đọc Storii-Note"></a> | <a href="assets/screens/07-lyrics.png"><img src="assets/screens/07-lyrics.png" alt="Menu lời bài hát"></a> |
+| <a href="assets/screens/08-search.png"><img src="assets/screens/08-search.png" alt="Tìm kiếm"></a> | <a href="assets/screens/09-countdown.png"><img src="assets/screens/09-countdown.png" alt="Âm lịch & đếm ngược"></a> |
+| <a href="assets/screens/10-playlist.png"><img src="assets/screens/10-playlist.png" alt="Playlist của tôi"></a> | <a href="assets/screens/11-settings.png"><img src="assets/screens/11-settings.png" alt="Cài đặt"></a> |
+| <a href="assets/screens/12-login.png"><img src="assets/screens/12-login.png" alt="Đăng nhập"></a> |  |
 
 ## Tài khoản & dữ liệu của bạn
 
